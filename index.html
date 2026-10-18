@@ -1541,12 +1541,10 @@
 
         <!-- Channel Selector Tabs -->
         <div class="grid grid-cols-3 gap-2.5 p-1.5 rounded-2xl bg-slate-950/80 border border-slate-800 text-xs font-mono">
-          <button onclick="setContactChannel('whatsapp')" id="btn-chan-whatsapp" 
-                  class="py-2.5 px-3 rounded-xl border border-emerald-500/40 bg-emerald-500/15 text-emerald-300 font-semibold transition flex items-center justify-center gap-2">
-            <svg class="w-4 h-4 fill-current text-emerald-400" viewBox="0 0 24 24">
-              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-            </svg>
-            <span>WhatsApp Direct</span>
+          <button onclick="setContactChannel('email')" id="btn-chan-email" 
+                  class="py-2.5 px-3 rounded-xl border border-purple-500/40 bg-purple-500/15 text-purple-300 font-semibold transition flex items-center justify-center gap-2">
+            <i data-lucide="mail" class="w-4 h-4 text-purple-400"></i>
+            <span>Email Dispatch</span>
           </button>
 
           <button onclick="setContactChannel('linkedin')" id="btn-chan-linkedin" 
@@ -1555,118 +1553,15 @@
             <span>LinkedIn DM</span>
           </button>
 
-          <button onclick="setContactChannel('email')" id="btn-chan-email" 
+          <button onclick="setContactChannel('github')" id="btn-chan-github" 
                   class="py-2.5 px-3 rounded-xl border border-transparent text-slate-400 hover:text-white transition flex items-center justify-center gap-2">
-            <i data-lucide="mail" class="w-4 h-4 text-purple-400"></i>
-            <span>Email Dispatch</span>
+            <i data-lucide="github" class="w-4 h-4 text-emerald-400"></i>
+            <span>GitHub & Social</span>
           </button>
         </div>
 
-        <!-- 1. WHATSAPP DIRECT CHAT PANEL (ACTIVE DEFAULT) -->
-        <div id="contact-panel-whatsapp" class="glass-card rounded-2xl p-6 sm:p-8 border-emerald-500/30 space-y-6">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-5">
-            <div class="flex items-center gap-3">
-              <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
-                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
-                  <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-                </svg>
-              </div>
-              <div>
-                <h3 class="text-xl font-bold text-white flex items-center gap-2">
-                  <span>Direct WhatsApp Channel</span>
-                  <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">ONLINE</span>
-                </h3>
-                <p class="text-xs text-slate-400 font-mono mt-0.5">Instant messaging for quick queries, project discussions & hackathon connections</p>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-2">
-              <span class="text-xs font-mono text-slate-400">+91 87776 79256</span>
-              <button onclick="copyToClipboard('+918777679256', 'WhatsApp phone number copied!')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition" title="Copy Number">
-                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Quick Starter Templates -->
-          <div class="space-y-3">
-            <label class="block text-xs font-mono text-slate-300">Choose a Starter Message Template:</label>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-mono">
-              <button onclick="setWaTemplate('Hi Praneeth, I saw your portfolio and Satyameva Aegis project on GitHub. I would love to connect regarding hackathon collaboration!')" 
-                      class="text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-emerald-500/40 text-slate-300 transition">
-                🤝 <strong>Hackathon / Project Collaboration</strong>
-              </button>
-              <button onclick="setWaTemplate('Hi Praneeth, I reviewed your SIH 2026 presentation for Satyameva Aegis. Would like to discuss technical implementation details.')" 
-                      class="text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-cyan-500/40 text-slate-300 transition">
-                ⚡ <strong>SIH 2026 / Satyameva Aegis Query</strong>
-              </button>
-              <button onclick="setWaTemplate('Hi Praneeth, I am reaching out regarding an internship / project engineering opportunity in Cybersecurity / Systems.')" 
-                      class="text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-purple-500/40 text-slate-300 transition">
-                💼 <strong>Internship / Engineering Opportunity</strong>
-              </button>
-              <button onclick="setWaTemplate('Hi Praneeth, loved your YouTube pitch for Satyameva Aegis (@flixyte). Just wanted to connect and chat tech!')" 
-                      class="text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-red-500/40 text-slate-300 transition">
-                🎬 <strong>YouTube / Tech Networking</strong>
-              </button>
-            </div>
-          </div>
-
-          <!-- Message Composition Box -->
-          <div class="space-y-2">
-            <label class="block text-xs font-mono text-slate-400">Custom Message Payload:</label>
-            <textarea id="wa-custom-msg" rows="3" 
-                      class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-slate-800 text-white font-mono text-xs sm:text-sm focus:outline-none focus:border-emerald-500 transition" 
-                      placeholder="Hi Praneeth, I saw your portfolio and Satyameva Aegis project on GitHub. I'd love to connect regarding..."></textarea>
-          </div>
-
-          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
-            <div class="flex items-center gap-2 flex-wrap text-xs font-mono text-slate-400">
-              <span class="flex items-center gap-1"><i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i> Direct End-to-End Encryption</span>
-              <span>•</span>
-              <span>Direct to A. Praneeth Sai</span>
-            </div>
-
-            <button onclick="launchWhatsApp()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 text-black font-semibold font-mono text-xs sm:text-sm hover:opacity-95 transition shadow-lg shadow-emerald-500/25 flex items-center gap-2">
-              <span>Open WhatsApp Chat</span>
-              <i data-lucide="send" class="w-4 h-4"></i>
-            </button>
-          </div>
-        </div>
-
-        <!-- 2. LINKEDIN DIRECT PANEL -->
-        <div id="contact-panel-linkedin" class="hidden glass-card rounded-2xl p-6 sm:p-8 border-cyan-500/30 space-y-6">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-5">
-            <div class="flex items-center gap-3">
-              <div class="w-12 h-12 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0">
-                <i data-lucide="linkedin" class="w-6 h-6"></i>
-              </div>
-              <div>
-                <h3 class="text-xl font-bold text-white flex items-center gap-2">
-                  <span>Professional Network (LinkedIn)</span>
-                  <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">RECOMMENDED</span>
-                </h3>
-                <p class="text-xs text-slate-400 font-mono mt-0.5">Professional endorsements, engineering updates, and career connections</p>
-              </div>
-            </div>
-
-            <a href="https://www.linkedin.com/in/a-praneeth-sai-089023289/" target="_blank" class="px-4 py-2 rounded-xl bg-cyan-500 text-black font-semibold font-mono text-xs hover:bg-cyan-400 transition flex items-center gap-1.5 shadow-lg shadow-cyan-500/20">
-              <span>Connect on LinkedIn</span>
-              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-
-          <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-3 font-mono text-xs">
-            <div class="text-slate-300 leading-relaxed">
-              Profile URL: <a href="https://www.linkedin.com/in/a-praneeth-sai-089023289/" target="_blank" class="text-cyan-400 hover:underline">linkedin.com/in/a-praneeth-sai-089023289</a>
-            </div>
-            <p class="text-slate-400 text-[11px] leading-relaxed">
-              Ideal for recruiters, SIH jury members, engineering mentors, and industry collaborators looking for formal credential evaluation, academic background, and real project updates.
-            </p>
-          </div>
-        </div>
-
-        <!-- 3. EMAIL DISPATCH PANEL -->
-        <div id="contact-panel-email" class="hidden glass-card rounded-2xl p-6 sm:p-8 border-purple-500/30 space-y-6">
+        <!-- 1. EMAIL DISPATCH PANEL (ACTIVE DEFAULT) -->
+        <div id="contact-panel-email" class="glass-card rounded-2xl p-6 sm:p-8 border-purple-500/30 space-y-6">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-5">
             <div class="flex items-center gap-3">
               <div class="w-12 h-12 rounded-2xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 shrink-0">
@@ -1677,16 +1572,39 @@
                   <span>Direct Email Dispatch</span>
                   <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-purple-500/20 text-purple-300 border border-purple-500/40">DUAL ROUTING</span>
                 </h3>
-                <p class="text-xs text-slate-400 font-mono mt-0.5">Dispatches to Personal & Jaypee Institutional Inboxes</p>
+                <p class="text-xs text-slate-400 font-mono mt-0.5">Dispatches simultaneously to Personal & Jaypee Institutional inboxes</p>
               </div>
             </div>
 
             <div class="flex items-center gap-2 text-xs font-mono">
-              <button onclick="copyToClipboard('praneethsai050@gmail.com', 'Personal email copied!')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition flex items-center gap-1.5">
+              <button onclick="copyToClipboard('praneethsai050@gmail.com', 'Personal email copied!')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition flex items-center gap-1.5" title="Copy Personal Email">
                 <i data-lucide="copy" class="w-3.5 h-3.5"></i> Personal Mail
               </button>
-              <button onclick="copyToClipboard('261034004@juitsolan.in', 'Institutional mail copied!')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition flex items-center gap-1.5">
+              <button onclick="copyToClipboard('261034004@juitsolan.in', 'Institutional mail copied!')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition flex items-center gap-1.5" title="Copy JUIT Email">
                 <i data-lucide="copy" class="w-3.5 h-3.5"></i> JUIT Mail
+              </button>
+            </div>
+          </div>
+
+          <!-- Quick Starter Templates for Email -->
+          <div class="space-y-3">
+            <label class="block text-xs font-mono text-slate-300">Choose a Starter Message Template:</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-mono">
+              <button onclick="setEmailTemplate('Hackathon / Project Collaboration', 'Hi Praneeth,\n\nI saw your portfolio and Satyameva Aegis project on GitHub. I would love to connect regarding hackathon collaboration and joint systems engineering!')" 
+                      class="text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-emerald-500/40 text-slate-300 transition">
+                🤝 <strong>Hackathon / Project Collaboration</strong>
+              </button>
+              <button onclick="setEmailTemplate('SIH 2026 / Satyameva Aegis Technical Query', 'Hi Praneeth,\n\nI reviewed your SIH 2026 presentation for Satyameva Aegis. Would like to discuss the zero-gas PoW architecture and Face-Lock verification details.')" 
+                      class="text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-cyan-500/40 text-slate-300 transition">
+                ⚡ <strong>SIH 2026 / Satyameva Aegis Query</strong>
+              </button>
+              <button onclick="setEmailTemplate('Cybersecurity / Systems Engineering Opportunity', 'Hi Praneeth,\n\nI am reaching out regarding an internship / project engineering opportunity in Cybersecurity / Systems.')" 
+                      class="text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-purple-500/40 text-slate-300 transition">
+                💼 <strong>Internship / Engineering Opportunity</strong>
+              </button>
+              <button onclick="setEmailTemplate('YouTube / Tech Networking (@flixyte)', 'Hi Praneeth,\n\nLoved your YouTube pitch for Satyameva Aegis and tech videos on @flixyte. Wanted to connect and discuss cybersecurity projects!')" 
+                      class="text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800 hover:border-red-500/40 text-slate-300 transition">
+                🎬 <strong>YouTube / Tech Networking</strong>
               </button>
             </div>
           </div>
@@ -1734,6 +1652,91 @@
 
           <div id="contact-success" class="hidden p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 font-mono text-xs">
             ✓ Email client opened! Message payload formatted for both personal and JUIT academic mail.
+          </div>
+        </div>
+
+        <!-- 2. LINKEDIN DIRECT PANEL -->
+        <div id="contact-panel-linkedin" class="hidden glass-card rounded-2xl p-6 sm:p-8 border-cyan-500/30 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0">
+                <i data-lucide="linkedin" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                  <span>Professional Network (LinkedIn)</span>
+                  <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">RECOMMENDED</span>
+                </h3>
+                <p class="text-xs text-slate-400 font-mono mt-0.5">Professional endorsements, engineering updates, and career connections</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button onclick="copyToClipboard('https://www.linkedin.com/in/a-praneeth-sai-089023289/', 'LinkedIn URL copied!')" class="p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition" title="Copy Profile Link">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+              <a href="https://www.linkedin.com/in/a-praneeth-sai-089023289/" target="_blank" class="px-4 py-2 rounded-xl bg-cyan-500 text-black font-semibold font-mono text-xs hover:bg-cyan-400 transition flex items-center gap-1.5 shadow-lg shadow-cyan-500/20">
+                <span>Connect on LinkedIn</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-3 font-mono text-xs">
+            <div class="text-slate-300 leading-relaxed">
+              Profile URL: <a href="https://www.linkedin.com/in/a-praneeth-sai-089023289/" target="_blank" class="text-cyan-400 hover:underline">linkedin.com/in/a-praneeth-sai-089023289</a>
+            </div>
+            <p class="text-slate-400 text-[11px] leading-relaxed">
+              Ideal for recruiters, SIH jury members, engineering mentors, and industry collaborators looking for formal credential evaluation, academic background, and real project updates.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3. GITHUB & SOCIAL COLLABORATION PANEL -->
+        <div id="contact-panel-github" class="hidden glass-card rounded-2xl p-6 sm:p-8 border-emerald-500/30 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+                <i data-lucide="github" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                  <span>GitHub & Social Collaboration Hub</span>
+                  <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">OPEN SOURCE</span>
+                </h3>
+                <p class="text-xs text-slate-400 font-mono mt-0.5">Explore open-source repositories, file technical issues, sponsor projects & follow updates</p>
+              </div>
+            </div>
+
+            <a href="https://github.com/praneethsai050-cmd" target="_blank" class="px-4 py-2 rounded-xl bg-emerald-500 text-black font-semibold font-mono text-xs hover:bg-emerald-400 transition flex items-center gap-1.5 shadow-lg shadow-emerald-500/20">
+              <span>View GitHub Profile</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <a href="https://github.com/sponsors/praneethsai050-cmd" target="_blank" class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 hover:border-pink-500/50 transition group space-y-2 block">
+              <div class="flex items-center justify-between text-pink-400 font-mono text-xs font-semibold">
+                <span class="flex items-center gap-1.5"><i data-lucide="heart" class="w-4 h-4 fill-pink-500"></i> Sponsor</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 opacity-60 group-hover:opacity-100 transition"></i>
+              </div>
+              <p class="text-[11px] text-slate-400 font-mono">Back independent cybersecurity & blockchain open-source research.</p>
+            </a>
+
+            <a href="https://youtube.com/@flixyte" target="_blank" class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 hover:border-red-500/50 transition group space-y-2 block">
+              <div class="flex items-center justify-between text-red-400 font-mono text-xs font-semibold">
+                <span class="flex items-center gap-1.5"><i data-lucide="youtube" class="w-4 h-4"></i> YouTube</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 opacity-60 group-hover:opacity-100 transition"></i>
+              </div>
+              <p class="text-[11px] text-slate-400 font-mono">Watch hackathon pitches, systems breakdowns & tech tutorials @flixyte.</p>
+            </a>
+
+            <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-2">
+              <div class="flex items-center justify-between text-cyan-400 font-mono text-xs font-semibold">
+                <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-4 h-4"></i> Location</span>
+              </div>
+              <p class="text-[11px] text-slate-400 font-mono">JUIT Waknaghat, Solan (HP) & Ambala Cantt, Haryana (India).</p>
+            </div>
           </div>
         </div>
 
@@ -3184,9 +3187,16 @@ Vulnerabilities Found: 0 (System Status: <span class="text-emerald-400 font-bold
       });
     }
 
-    // Contact Hub Interactions (WhatsApp, LinkedIn, Email)
+    // Contact Hub Interactions (Email, LinkedIn, GitHub)
     function setContactChannel(channel) {
-      const channels = ['whatsapp', 'linkedin', 'email'];
+      const channels = ['email', 'linkedin', 'github'];
+      const activeStyles = {
+        email: 'py-2.5 px-3 rounded-xl border border-purple-500/40 bg-purple-500/15 text-purple-300 font-semibold transition flex items-center justify-center gap-2',
+        linkedin: 'py-2.5 px-3 rounded-xl border border-cyan-500/40 bg-cyan-500/15 text-cyan-300 font-semibold transition flex items-center justify-center gap-2',
+        github: 'py-2.5 px-3 rounded-xl border border-emerald-500/40 bg-emerald-500/15 text-emerald-300 font-semibold transition flex items-center justify-center gap-2'
+      };
+      const inactiveStyle = 'py-2.5 px-3 rounded-xl border border-transparent text-slate-400 hover:text-white transition flex items-center justify-center gap-2';
+
       channels.forEach(ch => {
         const panel = document.getElementById(`contact-panel-${ch}`);
         const btn = document.getElementById(`btn-chan-${ch}`);
@@ -3199,9 +3209,9 @@ Vulnerabilities Found: 0 (System Status: <span class="text-emerald-400 font-bold
         }
         if (btn) {
           if (ch === channel) {
-            btn.className = 'py-2.5 px-3 rounded-xl bg-slate-800 text-white border border-slate-700 shadow-sm transition flex items-center justify-center gap-2';
+            btn.className = activeStyles[ch] || 'py-2.5 px-3 rounded-xl bg-slate-800 text-white border border-slate-700 shadow-sm transition flex items-center justify-center gap-2';
           } else {
-            btn.className = 'py-2.5 px-3 rounded-xl border border-transparent text-slate-400 hover:text-white transition flex items-center justify-center gap-2';
+            btn.className = inactiveStyle;
           }
         }
       });
@@ -3210,22 +3220,15 @@ Vulnerabilities Found: 0 (System Status: <span class="text-emerald-400 font-bold
       }
     }
 
-    function setWaTemplate(msg) {
-      const waInput = document.getElementById('wa-custom-msg');
-      if (waInput) {
-        waInput.value = msg;
-        waInput.focus();
+    function setEmailTemplate(subject, body) {
+      const subjInput = document.getElementById('contact-subject');
+      const msgInput = document.getElementById('contact-message');
+      if (subjInput) subjInput.value = subject;
+      if (msgInput) {
+        msgInput.value = body;
+        msgInput.focus();
       }
-    }
-
-    function launchWhatsApp() {
-      const waInput = document.getElementById('wa-custom-msg');
-      const text = (waInput && waInput.value.trim()) 
-        ? waInput.value.trim() 
-        : "Hi Praneeth, I reviewed your portfolio and Satyameva Aegis project on GitHub. I'd love to connect!";
-      const phone = "918777679256";
-      const waUrl = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
-      window.open(waUrl, '_blank', 'noopener,noreferrer');
+      showToast('Template loaded into email form!');
     }
 
     let toastTimer = null;

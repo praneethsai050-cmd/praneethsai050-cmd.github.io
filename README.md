@@ -15,7 +15,7 @@ Live Website: **[https://praneethsai050-cmd.github.io](https://praneethsai050-cm
   - `💻 Engineering & Repos` — 100% original project repositories including **Satyameva Aegis**, **GhostChat (E2EE)**, **SecurePassGuard**, and **SchoolSportsHub**.
   - `🛡️ Security Arsenal` — Skills matrix, competitive honors, and the newly added **Interactive Security Lab Workbench**.
   - `⌨️ Cyber Terminal & CTF` — Interactive command-line workspace and **Operation Aegis Shield** 3-tier CTF engine.
-  - `📬 Contact & Transmission` — Multi-channel direct dispatch (WhatsApp direct template, LinkedIn, JUIT institutional email).
+  - `📬 Contact & Transmission` — Multi-channel direct dispatch (Dual-routing Email composer, LinkedIn Professional Network, GitHub & Social hub).
 - **Dual UX View Modes:**
   - **Workspace Mode (Default):** Tab-based focused workspace with custom glowing active tab indicators (`.workspace-tab.tab-active`).
   - **Continuous Mode:** Single-click toggle in the header for traditional continuous vertical scrolling.
