@@ -98,23 +98,6 @@ An authentic Unix-style terminal emulator built with custom shell parsing, sound
 
 ---
 
-## 🚀 How to Run & Preview Locally
-
-### Option 1: Direct Browser Launch
-Simply double-click `index.html` or run in PowerShell:
-```powershell
-Start-Process "C:\Users\hp\.gemini\antigravity\scratch\portfolio\index.html"
-```
-
-### Option 2: Local HTTP Server (Python)
-```powershell
-cd C:\Users\hp\.gemini\antigravity\scratch\portfolio
-python -m http.server 3000
-```
-Then visit `http://localhost:3000` in your browser.
-
----
-
 ## 🌐 Live Deployment
 The portfolio is deployed directly to **GitHub Pages**:
 - **Repository:** `https://github.com/praneethsai050-cmd/praneethsai050-cmd.github.io`
