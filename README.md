@@ -91,7 +91,7 @@ An authentic Unix-style terminal emulator built with custom shell parsing, sound
 ---
 
 ### 5. 💻 100% Genuine Project Showcase
-- **Satyameva Aegis (Flagship):** Decentralized academic credential issuance platform featuring PoW blockchain ledger, Gemini AI OCR, Face-Lock AI, and instant QR verification.
+- **Satyameva Aegis (Flagship — Live on Render):** Decentralized academic credential issuance platform featuring PoW blockchain ledger, Gemini AI OCR, Face-Lock AI, and instant QR verification ([Launch App](https://satyameva.onrender.com)).
 - **EchoGuard AI (Live Demo on YouTube):** Multi-layer audio deepfake detection & voice forensics suite combining Librosa acoustic signal physics, PyTorch/Hugging Face neural classification, Gemini 2.5 Flash multimodal reasoning, and audited 5/5 Firebase Firestore persistence ([Watch Live Demo](https://youtu.be/95FQ2x59U_U)).
 - **GhostChat (Live on Render):** Ephemeral peer-to-peer encrypted chat utilizing WebRTC data channels with DTLS-SRTP 256-bit AES-GCM encryption and zero server-side message logging.
 - **SecurePassGuard:** Real-time client-side password entropy & vulnerability analyzer with zero tracking.
